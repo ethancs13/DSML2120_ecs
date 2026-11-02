@@ -7,6 +7,9 @@ st.set_page_config(
 )
 
 st.title(" Welcome to My Streamlit Site")
+
+st.page_link("pages/4_Sales_Dashboard.py", label="Go to my dashboard")
+
 st.markdown(
     """
     This is a two-page Streamlit app:
